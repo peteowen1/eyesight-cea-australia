@@ -73,6 +73,7 @@ def fetch_json_cached(url: str, path: Path, desc: str) -> dict | list:
     r = requests.get(url, timeout=30)
     r.raise_for_status()
     data = r.json()
+    path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(data), encoding="utf-8")
     return data
 
@@ -80,7 +81,7 @@ def fetch_json_cached(url: str, path: Path, desc: str) -> dict | list:
 def load_who_cataract_coverage() -> tuple[pd.DataFrame, pd.DataFrame]:
     wb_raw = fetch_json_cached(
         "https://api.worldbank.org/v2/country?format=json&per_page=400",
-        ROOT / "data-raw" / "neglected-suffering" / "wb_countries.json",
+        RAW_DIR / "wb_countries.json",
         "World Bank Countries metadata",
     )
     wb = pd.DataFrame([
@@ -308,8 +309,8 @@ def main() -> None:
     ax2.set_yticks(y2)
     ax2.set_yticklabels(scen_df["short_label"], fontsize=8.1, fontweight="bold", color=INK)
     ax2.invert_yaxis()
-    ax2.set_xlim(0, float(scen_df["xcash_p90"].max()) + 34.0)
-    ax2.set_xlabel("Cost-Effectiveness (Multiples of GiveDirectly Cash, Oct 2026 Anchor)", fontsize=8.8)
+    ax2.set_xlim(0, float(scen_df["xcash_p90"].max()) + 42.0)
+    ax2.set_xlabel("Cost-Effectiveness (Multiples of GiveDirectly Cash; 1x ≈ $1,248/DALY)", fontsize=8.7, parse_math=False)
     ax2.set_title(
         "B. Fred Hollows Cataracts & Reading Glasses vs GiveWell's 10x Bar\nStripping '$25' Gloss Leaves $113 Rural Surgery Near 10x; Targeted Glasses Soar",
         fontsize=9.3, fontweight="bold", loc="left", pad=10, parse_math=False,
@@ -319,10 +320,12 @@ def main() -> None:
     ax2.spines["right"].set_visible(False)
 
     fig.suptitle("Does $25 Really Restore Sight? Auditing Fred Hollows Cataracts & Reading Glasses", fontsize=12.6, fontweight="bold", x=0.07, ha="left", y=0.95, parse_math=False)
+    fig.subplots_adjust(wspace=0.38, top=0.80, bottom=0.16, left=0.07, right=0.98)
     fig.text(
-        0.07, 0.02,
-        "Sources: Live WHO GHO (`CATARACTSURGICALEFFECTIVE`, `CATARACTSURGICAL`), Fred Hollows 2025 ACNC/Annual Report (A$131.1M, 212k ops; $25 ad vs $113 Africa system cost), PROSPER/THRIVE RCTs, GiveWell 2018 pause & May 2024 LSHTM RCT. 10,000 MC draws.",
-        fontsize=7.3, color=MUTED, parse_math=False,
+        0.07, 0.015,
+        "Metric: 'x cash' = multiples of GiveDirectly direct cash (1x cash ≈ $1,248/DALY or 0.00065 Δln(c)/$1 under GiveWell Oct 2026 moral weights; 10x ≈ GiveWell top-charity bar). 10,000 Monte Carlo draws.\n"
+        "Sources: Live WHO GHO (CATARACTSURGICALEFFECTIVE, CATARACTSURGICAL), Fred Hollows 2025 ACNC/Annual Report (A$131.1M, 212k ops; $25 ad vs $113 Africa system cost), PROSPER/THRIVE RCTs, GiveWell 2018 pause & May 2024 LSHTM RCT.",
+        fontsize=7.2, color=MUTED, parse_math=False,
     )
     out_p = OUT_DIR / "01_fred_hollows_and_eyeglasses_cea.png"
     fig.savefig(out_p)

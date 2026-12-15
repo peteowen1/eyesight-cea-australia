@@ -68,7 +68,7 @@ def main() -> None:
     fx = 0.65
     exp_2025_usd = 120.228 * 1e6 * fx
     cost_lenses = pd.DataFrame([
-        {"lens": "1. Marketing Ad ('Restore Sight')\nDirect surgical consumables/IOL", "cost_usd": 25.0, "implied_xcash_70add": 49.3},
+        {"lens": "1. Marketing Ad ('Restore Sight')\nDirect surgical consumables/IOL", "cost_usd": 25.0, "implied_xcash_70add": round(10.4 * 113.0 / 25.0, 1)},
         {"lens": "2. FH Africa Investment Case\nFull clinical + outreach + training", "cost_usd": 113.0, "implied_xcash_70add": 10.4},
         {"lens": "3. ACNC 2025 All-In / All Eye Ops\n(US$78.2M ÷ 511,623 ops/tx)", "cost_usd": round(exp_2025_usd / 511_623, 1), "implied_xcash_70add": round(10.4 * 113.0 / (exp_2025_usd / 511_623), 1)},
         {"lens": "4. ACNC 2025 All-In / Cataracts Only\n(Naive ceiling: ignores trachoma/screen)", "cost_usd": round(exp_2025_usd / 212_216, 1), "implied_xcash_70add": round(10.4 * 113.0 / (exp_2025_usd / 212_216), 1)},
@@ -86,8 +86,8 @@ def main() -> None:
         "cost_reconciliation_2025": cost_lenses.to_dict(orient="records"),
     }, indent=2), encoding="utf-8")
 
-    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(15.8, 6.4), dpi=180, gridspec_kw={"width_ratios": [1.05, 1.12]})
-    fig.subplots_adjust(wspace=0.35, top=0.80, bottom=0.14, left=0.07, right=0.97)
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(16.4, 6.6), dpi=180, gridspec_kw={"width_ratios": [0.96, 1.18]})
+    fig.subplots_adjust(wspace=0.52, top=0.80, bottom=0.17, left=0.06, right=0.98)
 
     # Panel A: 5-Year ACNC Revenue, Donations & Expenses Trajectory (A$M)
     yrs = acnc["year"].to_numpy()
@@ -124,7 +124,7 @@ def main() -> None:
     ax2.set_yticks(y2)
     ax2.set_yticklabels(cost_lenses["lens"], fontsize=7.9, fontweight="bold", color=INK)
     ax2.invert_yaxis()
-    ax2.set_xlim(0, 565)
+    ax2.set_xlim(0, 675)
     ax2.set_xlabel("Implied Unit Cost per Sight-Restoring Operation (USD, 0.65 FX)", fontsize=8.7)
     ax2.set_title(
         "B. Reconciling the '$25' Headline With ACNC 2025 Audited Accounts\nAll-In Spend ÷ All Eye Ops ($153) Lands Right Near Fred Hollows' $113 Model",
@@ -133,11 +133,12 @@ def main() -> None:
     ax2.spines["top"].set_visible(False)
     ax2.spines["right"].set_visible(False)
 
-    fig.suptitle("Wave 2 W2-10: ACNC Multi-Year Financial Audit of The Fred Hollows Foundation (2021–2025)", fontsize=12.4, fontweight="bold", x=0.07, ha="left", y=0.95)
+    fig.suptitle("ACNC Multi-Year Financial Audit of The Fred Hollows Foundation (2021–2025)", fontsize=12.4, fontweight="bold", x=0.06, ha="left", y=0.95)
     fig.text(
-        0.07, 0.02,
+        0.06, 0.018,
+        "Metric: 'x cash' = multiples of GiveDirectly unconditional cash (1x cash ≈ $1,248/DALY under GiveWell moral weights; 10x ≈ GiveWell top-charity bar). '70% add.' assumes 30% of surgeries would occur anyway.\n"
         "Sources: ACNC Charity Register AIS filings & Consolidated Financial Statements (ABN 46 070 556 642, 2021–2025); Fred Hollows 2025 Annual Report (212,216 cataract ops; 511,623 total eye ops/treatments; 12.9M trachoma MDA).",
-        fontsize=7.3, color=MUTED, parse_math=False,
+        fontsize=7.1, color=MUTED, parse_math=False,
     )
     out_p = OUT_DIR / "03_acnc_fred_hollows_audit_w210.png"
     fig.savefig(out_p)

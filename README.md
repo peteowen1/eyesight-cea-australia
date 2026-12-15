@@ -4,6 +4,8 @@ An independent Australian quantitative audit of **The Fred Hollows Foundation's 
 
 Companion repo to [`charity-ce-uncertainty`](https://github.com/peteowen1/charity-ce-uncertainty), [`givewell-lookback-audit`](https://github.com/peteowen1/givewell-lookback-audit), and [`famine-early-warning-audit`](https://github.com/peteowen1/famine-early-warning-audit).
 
+> **How to read `xCash` (multiples of cash):** GiveWell benchmarks every charity against **GiveDirectly** unconditional cash transfers to families in extreme poverty (`1x cash`). Under GiveWell's Oct 2026 moral weights, `1x cash` corresponds to **~US$1,248 per DALY-equivalent** (or `0.00065` household `Δln(c)` per dollar), so GiveWell's `10x cash` top-charity bar corresponds to **~US$125 per DALY-equivalent**. "70% additionality" assumes 30% of surgeries would eventually happen anyway without the charity.
+
 ---
 
 ## Key Verified Findings
@@ -26,7 +28,7 @@ Even with Fred Hollows, Seva, and Sightsavers active across Africa, **Sub-Sahara
 
 ### 3. Five-Year ACNC Financial Reconciliation (`2021-2025`, `fred_hollows_acnc_2021_2025_w210.csv`)
 Reconciling The Fred Hollows Foundation's ACNC Annual Information Statements (`A$94.55M` in 2021 -> `A$131.05M` in 2025, `74.3%` donations, `36.0%` employee expense share) across four cost lenses at `70%` rural additionality:
-1. **Marketing ad consumables (`US$25`):** `49.3x` cash.
+1. **Marketing ad consumables (`US$25`):** `47.0x` cash.
 2. **Africa Investment Case full clinical + outreach + training (`US$113`):** **`10.4x` cash**.
 3. **ACNC 2025 all-in / all eye ops & treatments (`US$152.7`):** `7.7x` cash.
 4. **ACNC 2025 all-in / cataracts only naive ceiling (`US$368.2`):** `3.2x` cash.
