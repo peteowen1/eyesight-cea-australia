@@ -48,7 +48,7 @@ GW_LOG_UTILS_PER_DOLLAR_1X = 0.00065
 
 def main() -> None:
     fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(15.6, 6.4), dpi=180)
-    fig.subplots_adjust(wspace=0.28, top=0.80, bottom=0.14, left=0.07, right=0.95)
+    fig.subplots_adjust(wspace=0.28, top=0.80, bottom=0.16, left=0.07, right=0.95)
 
     # Panel A: Cataract Surgery Break-Even Heatmap (Unit Cost vs Additionality)
     # Median effective DALY-equivalent value per genuinely additional sight-restoring surgery:
@@ -87,7 +87,7 @@ def main() -> None:
         fontsize=9.2, fontweight="bold", loc="left", pad=10, parse_math=False,
     )
     cb1 = plt.colorbar(im1, ax=ax1, fraction=0.045, pad=0.03)
-    cb1.set_label("GiveWell xCash (capped at 25x)", fontsize=8.0)
+    cb1.set_label("Multiples of Cash (1x = GiveDirectly, capped at 25x)", fontsize=7.9)
 
     # Panel B: Presbyopia Reading Glasses Break-Even Heatmap (Delivered Cost vs Worker Earnings Lift!)
     # Median parameters: 2.15 yr lifespan * 0.685 wear compliance * 0.65 hh income share + mild 0.018 DW health credit
@@ -124,7 +124,7 @@ def main() -> None:
         fontsize=9.2, fontweight="bold", loc="left", pad=10, parse_math=False,
     )
     cb2 = plt.colorbar(im2, ax=ax2, fraction=0.045, pad=0.03)
-    cb2.set_label("GiveWell xCash (capped at 30x)", fontsize=8.0)
+    cb2.set_label("Multiples of Cash (1x = GiveDirectly, capped at 30x)", fontsize=7.9)
 
     # Save exact analytical break-even numbers
     be = {
@@ -136,11 +136,12 @@ def main() -> None:
     (AN_DIR / "results_breakeven_b5a.json").write_text(json.dumps(be, indent=2), encoding="utf-8")
     print("BOARD B5a BREAK-EVEN THRESHOLDS:", json.dumps(be, indent=2))
 
-    fig.suptitle("Board B5a: Exact Break-Even Decision Maps for Cataract Surgery & Reading Glasses", fontsize=12.4, fontweight="bold", x=0.07, ha="left", y=0.95)
+    fig.suptitle("Exact Break-Even Decision Maps for Cataract Surgery & Reading Glasses", fontsize=12.4, fontweight="bold", x=0.07, ha="left", y=0.95)
     fig.text(
-        0.07, 0.02,
-        "Sources: Calibrated to GiveWell Oct 2026 ($1,248/DALY & 0.00065 Δln(c)/$1 at 1x cash), Fred Hollows $113 Africa unit cost, PROSPER/THRIVE RCTs, and GiveWell May 2024 $4.8M LSHTM trial design.",
-        fontsize=7.3, color=MUTED, parse_math=False,
+        0.07, 0.015,
+        "Metric: 1x cash = GiveDirectly direct cash (≈$1,248/DALY or 0.00065 Δln(c)/$1 under GiveWell Oct 2026 moral weights); 10x = GiveWell top-charity bar.\n"
+        "Sources: Fred Hollows $113 Africa system unit cost, PROSPER/THRIVE RCTs, and GiveWell May 2024 $4.8M LSHTM Kenya/India trial design.",
+        fontsize=7.2, color=MUTED, parse_math=False,
     )
     out_p = OUT_DIR / "02_eyesight_breakeven_heatmaps_b5a.png"
     fig.savefig(out_p)

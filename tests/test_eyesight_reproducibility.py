@@ -20,6 +20,7 @@ def test_breakeven_and_acnc_scripts_reproduce_cleanly():
     assert acnc["abn"] == "46 070 556 642"
     assert acnc["rev_growth_2021_2025_pct"] == 38.6
     assert acnc["acnc_5yr"][-1]["revenue_aud_m"] == 131.05
+    assert acnc["cost_reconciliation_2025"][0]["implied_xcash_70add"] == 47.0
     for png in (
         "01_fred_hollows_and_eyeglasses_cea.png",
         "02_eyesight_breakeven_heatmaps_b5a.png",
