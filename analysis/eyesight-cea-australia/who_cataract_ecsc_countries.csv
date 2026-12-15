@@ -1,0 +1,31 @@
+iso3,country,region,income_group,yr_ecsc_pct,ecsc_pct,yr_csc_pct,csc_pct,quality_gap_pp
+ARG,Argentina,Latin America & Caribbean,Upper middle income,2013,59.0,2013,67.0,8.0
+BOL,Bolivia,Latin America & Caribbean,Lower middle income,2014,23.0,2014,38.0,15.0
+BWA,Botswana,Sub-Saharan Africa,Upper middle income,2015,36.0,2015,52.0,16.0
+DOM,Dominican Republic,Latin America & Caribbean,Upper middle income,2008,16.0,2008,26.0,10.0
+ECU,Ecuador,Latin America & Caribbean,Upper middle income,2009,29.0,2009,41.0,12.0
+ERI,Eritrea,Sub-Saharan Africa,Low income,2008,20.0,2008,40.0,20.0
+GMB,"Gambia, The",Sub-Saharan Africa,Low income,2007,19.0,2007,33.0,14.0
+GNB,Guinea-Bissau,Sub-Saharan Africa,Low income,2010,4.0,2010,14.0,10.0
+GTM,Guatemala,Latin America & Caribbean,Upper middle income,2015,13.0,2015,17.0,4.0
+HND,Honduras,Latin America & Caribbean,Lower middle income,2013,28.0,2013,40.0,12.0
+HUN,Hungary,Europe & Central Asia,High income,2015,70.0,2015,81.0,11.0
+KHM,Cambodia,East Asia & Pacific,Lower middle income,2007,14.0,2007,24.0,10.0
+LAO,Lao PDR,East Asia & Pacific,Lower middle income,2007,13.0,2007,22.0,9.0
+LKA,Sri Lanka,South Asia,Upper middle income,2016,32.0,2016,51.0,19.0
+MDA,Moldova,Europe & Central Asia,Upper middle income,2012,13.0,2012,29.0,16.0
+MDV,Maldives,South Asia,Upper middle income,2016,52.0,2016,69.0,17.0
+MNG,Mongolia,East Asia & Pacific,Upper middle income,2013,20.0,2013,36.0,16.0
+MYS,Malaysia,East Asia & Pacific,Upper middle income,2014,60.0,2014,66.0,6.0
+NGA,Nigeria,Sub-Saharan Africa,Lower middle income,2007,8.0,2007,21.0,13.0
+PAN,Panama,Latin America & Caribbean,High income,2013,34.0,2013,53.0,19.0
+PER,Peru,Latin America & Caribbean,Upper middle income,2011,26.0,2011,37.0,11.0
+PRY,Paraguay,Latin America & Caribbean,Upper middle income,2011,49.0,2011,61.0,12.0
+RWA,Rwanda,Sub-Saharan Africa,Low income,2015,34.0,2015,44.0,10.0
+SLE,Sierra Leone,Sub-Saharan Africa,Low income,2011,11.0,2011,22.0,11.0
+SLV,El Salvador,Latin America & Caribbean,Upper middle income,2011,18.0,2011,28.0,10.0
+SUR,Suriname,Latin America & Caribbean,Upper middle income,2013,72.0,2013,81.0,9.0
+TLS,Timor-Leste,East Asia & Pacific,Lower middle income,2016,15.0,2016,21.0,6.0
+URY,Uruguay,Latin America & Caribbean,High income,2011,37.0,2011,50.0,13.0
+VEN,"Venezuela, RB",Latin America & Caribbean,Lower middle income,2004,24.0,2004,32.0,8.0
+VNM,Viet Nam,East Asia & Pacific,Upper middle income,2008,22.0,2008,39.0,17.0

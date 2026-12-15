@@ -1,0 +1,114 @@
+{
+  "fred_hollows_2025_acnc_checked": {
+    "revenue_aud_m": 131.1,
+    "cataract_operations_2025": 212216,
+    "total_eye_ops_treatments_2025": 511623,
+    "ad_consumable_cost_usd": 25.0,
+    "africa_system_unit_cost_usd": 113.0
+  },
+  "who_ecsc_by_tier": [
+    {
+      "group": "Low income",
+      "n_countries": 5,
+      "ecsc_median_pct": 19.0,
+      "csc_median_pct": 33.0,
+      "quality_gap_med_pp": 11.0
+    },
+    {
+      "group": "Lower middle income",
+      "n_countries": 7,
+      "ecsc_median_pct": 15.0,
+      "csc_median_pct": 24.0,
+      "quality_gap_med_pp": 10.0
+    },
+    {
+      "group": "Upper middle income",
+      "n_countries": 15,
+      "ecsc_median_pct": 29.0,
+      "csc_median_pct": 41.0,
+      "quality_gap_med_pp": 12.0
+    },
+    {
+      "group": "High income",
+      "n_countries": 3,
+      "ecsc_median_pct": 37.0,
+      "csc_median_pct": 53.0,
+      "quality_gap_med_pp": 13.0
+    },
+    {
+      "group": "Sub-Saharan Africa",
+      "n_countries": 7,
+      "ecsc_median_pct": 19.0,
+      "csc_median_pct": 33.0,
+      "quality_gap_med_pp": 13.0
+    }
+  ],
+  "cea_scenarios": [
+    {
+      "scenario": "Cataract \u2014 Ad Consumables Only ($25\u2013$38, 100% Add.)",
+      "short_label": "Cataract: '$25 Ad'\n(Consumables Only)",
+      "group": "Cataract",
+      "unit_cost_note": "$25\u2013$38",
+      "xcash_p10": 39.64,
+      "xcash_med": 55.27,
+      "xcash_p90": 75.5,
+      "prob_ge_10x_pct": 100.0,
+      "prob_ge_6x_pct": 100.0
+    },
+    {
+      "scenario": "Cataract \u2014 Fred Hollows Africa System ($113, Rural 70% Add.)",
+      "short_label": "Cataract: $113 Full\n(Rural 70% Add.)",
+      "group": "Cataract",
+      "unit_cost_note": "$90\u2013$145",
+      "xcash_p10": 7.27,
+      "xcash_med": 10.39,
+      "xcash_p90": 14.62,
+      "prob_ge_10x_pct": 55.2,
+      "prob_ge_6x_pct": 97.8
+    },
+    {
+      "scenario": "Cataract \u2014 All-In Loaded ($190, Rural 70% Add.)",
+      "short_label": "Cataract: $190 All-In\n(Rural 70% Add.)",
+      "group": "Cataract",
+      "unit_cost_note": "$165\u2013$220",
+      "xcash_p10": 4.42,
+      "xcash_med": 6.24,
+      "xcash_p90": 8.77,
+      "prob_ge_10x_pct": 3.2,
+      "prob_ge_6x_pct": 56.0
+    },
+    {
+      "scenario": "Cataract \u2014 Fred Hollows ($113, Skeptical 38% Add.)",
+      "short_label": "Cataract: $113 Full\n(Low 38% Add.)",
+      "group": "Cataract",
+      "unit_cost_note": "$90\u2013$145",
+      "xcash_p10": 3.68,
+      "xcash_med": 5.52,
+      "xcash_p90": 8.1,
+      "prob_ge_10x_pct": 2.0,
+      "prob_ge_6x_pct": 39.4
+    },
+    {
+      "scenario": "Reading Glasses \u2014 Targeted Manual Workers (PROSPER/THRIVE)",
+      "short_label": "Glasses: Targeted\nArtisans (+10\u201322%)",
+      "group": "Eyeglasses",
+      "unit_cost_note": "$8\u2013$22 deliv.",
+      "xcash_p10": 10.69,
+      "xcash_med": 17.1,
+      "xcash_p90": 27.32,
+      "prob_ge_10x_pct": 92.9,
+      "prob_ge_6x_pct": 99.8
+    },
+    {
+      "scenario": "Reading Glasses \u2014 General Rural Adults (GW LSHTM RCT Test)",
+      "short_label": "Glasses: General\nAdults (+2.5\u20137.5%)",
+      "group": "Eyeglasses",
+      "unit_cost_note": "$8\u2013$22 deliv.",
+      "xcash_p10": 4.26,
+      "xcash_med": 7.03,
+      "xcash_p90": 11.36,
+      "prob_ge_10x_pct": 17.7,
+      "prob_ge_6x_pct": 65.3
+    }
+  ]
+}

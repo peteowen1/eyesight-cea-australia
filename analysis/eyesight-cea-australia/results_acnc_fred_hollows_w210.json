@@ -1,0 +1,78 @@
+{
+  "abn": "46 070 556 642",
+  "rev_growth_2021_2025_pct": 38.6,
+  "acnc_5yr": [
+    {
+      "year": 2021,
+      "revenue_aud_m": 94.55,
+      "donations_aud_m": 79.7,
+      "govt_aud_m": null,
+      "expenses_aud_m": 92.42,
+      "employee_aud_m": null,
+      "donation_share_pct": 84.3,
+      "employee_share_pct": null
+    },
+    {
+      "year": 2022,
+      "revenue_aud_m": 102.7,
+      "donations_aud_m": 72.4,
+      "govt_aud_m": 15.8,
+      "expenses_aud_m": 100.7,
+      "employee_aud_m": 31.7,
+      "donation_share_pct": 70.5,
+      "employee_share_pct": 31.5
+    },
+    {
+      "year": 2023,
+      "revenue_aud_m": 111.1,
+      "donations_aud_m": 80.3,
+      "govt_aud_m": null,
+      "expenses_aud_m": 101.8,
+      "employee_aud_m": null,
+      "donation_share_pct": 72.3,
+      "employee_share_pct": null
+    },
+    {
+      "year": 2024,
+      "revenue_aud_m": 119.34,
+      "donations_aud_m": 83.53,
+      "govt_aud_m": 16.95,
+      "expenses_aud_m": 130.29,
+      "employee_aud_m": 44.23,
+      "donation_share_pct": 70.0,
+      "employee_share_pct": 33.9
+    },
+    {
+      "year": 2025,
+      "revenue_aud_m": 131.05,
+      "donations_aud_m": 97.4,
+      "govt_aud_m": 18.04,
+      "expenses_aud_m": 120.23,
+      "employee_aud_m": 43.28,
+      "donation_share_pct": 74.3,
+      "employee_share_pct": 36.0
+    }
+  ],
+  "cost_reconciliation_2025": [
+    {
+      "lens": "1. Marketing Ad ('Restore Sight')\nDirect surgical consumables/IOL",
+      "cost_usd": 25.0,
+      "implied_xcash_70add": 49.3
+    },
+    {
+      "lens": "2. FH Africa Investment Case\nFull clinical + outreach + training",
+      "cost_usd": 113.0,
+      "implied_xcash_70add": 10.4
+    },
+    {
+      "lens": "3. ACNC 2025 All-In / All Eye Ops\n(US$78.2M \u00f7 511,623 ops/tx)",
+      "cost_usd": 152.7,
+      "implied_xcash_70add": 7.7
+    },
+    {
+      "lens": "4. ACNC 2025 All-In / Cataracts Only\n(Naive ceiling: ignores trachoma/screen)",
+      "cost_usd": 368.2,
+      "implied_xcash_70add": 3.2
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+scenario,short_label,group,unit_cost_note,xcash_p10,xcash_med,xcash_p90,prob_ge_10x_pct,prob_ge_6x_pct
+"Cataract — Ad Consumables Only ($25–$38, 100% Add.)","Cataract: '$25 Ad'
+(Consumables Only)",Cataract,$25–$38,39.64,55.27,75.5,100.0,100.0
+"Cataract — Fred Hollows Africa System ($113, Rural 70% Add.)","Cataract: $113 Full
+(Rural 70% Add.)",Cataract,$90–$145,7.27,10.39,14.62,55.2,97.8
+"Cataract — All-In Loaded ($190, Rural 70% Add.)","Cataract: $190 All-In
+(Rural 70% Add.)",Cataract,$165–$220,4.42,6.24,8.77,3.2,56.0
+"Cataract — Fred Hollows ($113, Skeptical 38% Add.)","Cataract: $113 Full
+(Low 38% Add.)",Cataract,$90–$145,3.68,5.52,8.1,2.0,39.4
+Reading Glasses — Targeted Manual Workers (PROSPER/THRIVE),"Glasses: Targeted
+Artisans (+10–22%)",Eyeglasses,$8–$22 deliv.,10.69,17.1,27.32,92.9,99.8
+Reading Glasses — General Rural Adults (GW LSHTM RCT Test),"Glasses: General
+Adults (+2.5–7.5%)",Eyeglasses,$8–$22 deliv.,4.26,7.03,11.36,17.7,65.3
